@@ -1,5 +1,7 @@
 # Entity Tag
 
+[中文文档](README_CN.md)
+
 A Python CLI tool that identifies financial entities (stocks, industries, etc.) in text using LLMs.
 
 It runs a ReAct agent that combines general knowledge with optional Skills to recognize entities, and can search the web via Brave Search when uncertain.
