@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "entity-tag"
+version = "0.1.0"
+description = "CLI tool for identifying financial entities in text using LLMs"
+requires-python = ">=3.10"
+dependencies = [
+    "requests",
+    "pyyaml",
+]
+
+[project.scripts]
+entity-tag = "entity_tag.cli:main"
